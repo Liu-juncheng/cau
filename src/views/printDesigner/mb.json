@@ -1,0 +1,99 @@
+{
+  "panels": [
+    {
+      "index": 0,
+      "name": 1,
+      "height": 297,
+      "width": 210,
+      "paperHeader": 49.5,
+      "paperFooter": 780.0000000000001,
+      "printElements": [
+        {
+          "options": {
+            "left": 24,
+            "top": 19.5,
+            "height": 600,
+            "width": 550,
+            "right": 573.25,
+            "bottom": 55.4999885559082,
+            "vCenter": 298.25,
+            "hCenter": 37.4999885559082,
+            "coordinateSync": false,
+            "widthHeightSync": false,
+            "columns": [
+              [
+                { "width": 275, "title": "", "field": "", "checked": true, "columnId": "", "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 100, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 87.12176559134758, "title": "秀拓瓶", "checked": true, "fixed": false, "rowspan": 9, "colspan": 1, "align": "center" },
+                { "width": 275, "title": "", "field": "", "checked": true, "columnId": "", "fixed": false, "rowspan": 1, "colspan": 1 }
+              ],
+              [
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 100, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 }
+              ],
+              [
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 100, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 }
+              ],
+              [
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 100, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 }
+              ],
+              [
+                { "width": 275, "title": "", "field": "", "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 100, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 }
+              ],
+              [
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 100, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 }
+              ],
+              [
+                { "width": 275, "title": "", "field": "", "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 100, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 }
+              ],
+              [
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 100, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 275, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 }
+              ],
+              [
+                { "width": 158.4694183171979, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 145.11977773044012, "title": "", "field": "", "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 },
+                { "width": 159.2890383610144, "checked": true, "fixed": false, "rowspan": 1, "colspan": 1 }
+              ]
+            ]
+          },
+          "printElementType": {
+            "title": "空白表格",
+            "type": "table",
+            "editable": true,
+            "columnDisplayEditable": true,
+            "columnDisplayIndexEditable": true,
+            "columnTitleEditable": true,
+            "columnResizable": true,
+            "columnAlignEditable": true,
+            "isEnableEditField": true,
+            "isEnableContextMenu": true,
+            "isEnableInsertRow": true,
+            "isEnableDeleteRow": true,
+            "isEnableInsertColumn": true,
+            "isEnableDeleteColumn": true,
+            "isEnableMergeCell": true
+          }
+        },
+        { "options": { "left": 198, "top": 208.5, "height": 150, "width": 150 }, "printElementType": { "title": "图片", "type": "image" } }
+      ],
+      "paperNumberLeft": 565.5,
+      "paperNumberTop": 573,
+      "paperNumberContinue": true,
+      "watermarkOptions": { "content": "vue-plugin-hiprint", "rotate": 25, "timestamp": true, "format": "YYYY-MM-DD HH:mm" },
+      "panelLayoutOptions": {}
+    }
+  ]
+}

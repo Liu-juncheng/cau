@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>路径</title>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="点位地图" transform="translate(-480.000000, -384.000000)">
+            <g id="编组-6备份" transform="translate(240.000000, 373.000000)">
+                <g id="编组-7" transform="translate(240.000000, 11.000000)">
+                    <path d="M14.786545,13.3136963 L9.99997686,18 L5.21344989,13.3136963 C2.56987568,10.7254972 2.56987568,6.52928814 5.21344989,3.94108897 C7.85702411,1.35297034 12.1430119,1.35297034 14.7865861,3.94108897 C17.4301192,6.52928814 17.4301192,10.7255374 14.786545,13.3136963 Z" id="路径" fill="#17B953" fill-rule="nonzero"></path>
+                    <circle id="椭圆形" fill="#FFFFFF" cx="10" cy="8.76923077" r="3.69230769"></circle>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

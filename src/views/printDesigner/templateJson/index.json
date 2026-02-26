@@ -1,0 +1,102 @@
+{
+  "_comment": "测试模板----",
+  "panels": [
+    {
+      "index": 0,
+      "name": 1,
+      "paperType": "A4",
+      "height": 297,
+      "width": 210,
+      "paperHeader": 0,
+      "paperFooter": 841.8897637795277,
+      "printElements": [
+        {
+          "options": {
+            "left": 0,
+            "top": 1.5,
+            "height": 50,
+            "width": 600,
+            "title": "测试合同标题11111111111111111111111",
+            "coordinateSync": false,
+            "widthHeightSync": false,
+            "fontSize": 17.25,
+            "color": "#0f0202",
+            "textAlign": "center",
+            "textContentVerticalAlign": "middle",
+            "qrCodeLevel": 0,
+            "right": 594.75,
+            "bottom": 51.5,
+            "vCenter": 294.75,
+            "hCenter": 26.5
+          },
+          "printElementType": {
+            "title": "文本",
+            "type": "text"
+          }
+        },
+        {
+          "options": {
+            "left": 15,
+            "top": 57,
+            "height": 118.5,
+            "width": 118.5,
+            "right": 132.7500228881836,
+            "bottom": 175.5,
+            "vCenter": 73.5000228881836,
+            "hCenter": 116.25,
+            "src": "/public/images/QRCode.jpg",
+            "fit": "",
+            "coordinateSync": false,
+            "widthHeightSync": false
+          },
+          "printElementType": {
+            "title": "图片",
+            "type": "image"
+          }
+        },
+        {
+          "options": {
+            "left": 363,
+            "top": 172.5,
+            "height": 153,
+            "width": 151.5,
+            "right": 514.5000228881836,
+            "bottom": 325.5,
+            "vCenter": 438.7500228881836,
+            "hCenter": 249,
+            "src": "/public/images/seal.jpg",
+            "fit": "",
+            "coordinateSync": false,
+            "widthHeightSync": false
+          },
+          "printElementType": {
+            "title": "图片",
+            "type": "image"
+          }
+        },
+        {
+          "options": {
+            "left": 9,
+            "top": 196.5,
+            "height": 100,
+            "width": 500,
+            "title": "测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111测试合同1111111111111111111111",
+            "right": 509.0000228881836,
+            "bottom": 498,
+            "vCenter": 259.0000228881836,
+            "hCenter": 348,
+            "coordinateSync": false,
+            "widthHeightSync": false
+          },
+          "printElementType": {
+            "title": "长文",
+            "type": "longText"
+          }
+        }
+      ],
+      "paperNumberContinue": true,
+      "watermarkOptions": {},
+      "panelLayoutOptions": {}
+    }
+  ]
+}
